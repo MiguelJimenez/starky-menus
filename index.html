@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#059669" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="Starky Menús: planificación semanal, historial navegable de recetas, búsqueda global y lista de la compra interactiva con modo offline." />
+  <title>Starky Menús · Planificación Semanal</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sticky Top Bar -->
+    <header class="topbar" role="banner">
+      <div class="topbar-inner">
+        <div class="topbar-row-primary">
+          <a href="#top" id="brand-home" class="brand" aria-label="Ir a la semana actual de Starky Menús">
+            <img src="./icons/icon.svg" alt="" class="brand-icon" width="32" height="32" />
+            <div class="brand-text">
+              <span class="brand-title">Starky Menús</span>
+              <span id="data-source-pill" class="source-pill hidden" aria-live="polite"></span>
+            </div>
+          </a>
+
+          <div class="topbar-actions">
+            <button id="btn-open-search" type="button" class="icon-btn" title="Buscar en todo el historial (/)" aria-label="Buscar recetas e ingredientes">
+              <span aria-hidden="true">🔍</span>
+              <span class="btn-label-sm">Buscar</span>
+            </button>
+            <button id="btn-open-history" type="button" class="icon-btn" title="Abrir historial de semanas" aria-label="Abrir historial de semanas" aria-haspopup="dialog" aria-controls="history-drawer">
+              <span aria-hidden="true">🗓️</span>
+              <span class="btn-label-sm">Historial</span>
+              <span id="history-count-badge" class="mini-badge mono">0</span>
+            </button>
+            <button id="btn-theme" type="button" class="icon-btn icon-only" title="Cambiar tema claro u oscuro" aria-label="Cambiar tema claro u oscuro">
+              <span id="theme-icon" aria-hidden="true">🌓</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Week Navigator -->
+        <div class="week-nav" role="navigation" aria-label="Navegación de semanas">
+          <button id="btn-prev-week" type="button" class="week-step-btn" title="Semana anterior (más antigua)" aria-label="Semana anterior">
+            <span aria-hidden="true">‹</span>
+            <span class="step-txt">Anterior</span>
+          </button>
+
+          <div class="week-select-wrap">
+            <label for="week-select" class="sr-only">Seleccionar semana</label>
+            <select id="week-select" class="week-select" aria-label="Seleccionar semana"></select>
+          </div>
+
+          <button id="btn-next-week" type="button" class="week-step-btn" title="Semana siguiente (más reciente)" aria-label="Semana siguiente">
+            <span class="step-txt">Siguiente</span>
+            <span aria-hidden="true">›</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <main id="app-main" class="container" role="main">
+      <!-- Loading / Error Banner -->
+      <section id="state-panel" class="state-card hidden" aria-live="polite"></section>
+
+      <!-- Active App Content -->
+      <div id="app-content" class="app-content hidden">
+        <!-- Week Hero Banner -->
+        <section id="week-hero" class="week-hero" aria-label="Resumen de la semana"></section>
+
+        <!-- Sticky Section Tabs -->
+        <nav class="section-tabs-wrap" aria-label="Secciones de la semana">
+          <div class="section-tabs" role="tablist">
+            <button id="tab-menu" type="button" role="tab" aria-selected="true" aria-controls="view-menu" class="tab-btn active" data-view="menu">
+              <span aria-hidden="true">🍽️</span>
+              <span>Menú</span>
+            </button>
+            <button id="tab-compra" type="button" role="tab" aria-selected="false" aria-controls="view-compra" class="tab-btn" data-view="compra">
+              <span aria-hidden="true">🛒</span>
+              <span>Compra</span>
+              <span id="tab-compra-badge" class="tab-badge mono" title="Artículos pendientes / total">0/0</span>
+            </button>
+            <button id="tab-aprovechamiento" type="button" role="tab" aria-selected="false" aria-controls="view-aprovechamiento" class="tab-btn" data-view="aprovechamiento">
+              <span aria-hidden="true">🔄</span>
+              <span>Aprovechamiento</span>
+            </button>
+            <button id="tab-balance" type="button" role="tab" aria-selected="false" aria-controls="view-balance" class="tab-btn" data-view="balance">
+              <span aria-hidden="true">📊</span>
+              <span>Balance LDL</span>
+            </button>
+            <button id="tab-buscar" type="button" role="tab" aria-selected="false" aria-controls="view-buscar" class="tab-btn" data-view="buscar">
+              <span aria-hidden="true">🔍</span>
+              <span>Buscar</span>
+            </button>
+          </div>
+        </nav>
+
+        <!-- View 1: Weekly Menu -->
+        <section id="view-menu" class="view-section" role="tabpanel" aria-labelledby="tab-menu"></section>
+
+        <!-- View 2: Shopping List -->
+        <section id="view-compra" class="view-section hidden" role="tabpanel" aria-labelledby="tab-compra"></section>
+
+        <!-- View 3: Aprovechamiento & Stock -->
+        <section id="view-aprovechamiento" class="view-section hidden" role="tabpanel" aria-labelledby="tab-aprovechamiento"></section>
+
+        <!-- View 4: Balance LDL -->
+        <section id="view-balance" class="view-section hidden" role="tabpanel" aria-labelledby="tab-balance"></section>
+
+        <!-- View 5: Global History Search -->
+        <section id="view-buscar" class="view-section hidden" role="tabpanel" aria-labelledby="tab-buscar">
+          <div class="search-panel card">
+            <div class="search-header">
+              <h2>🔍 Búsqueda Global en el Historial</h2>
+              <p class="muted-text">Busca platos, ingredientes, autores, utensilios o semanas en todo tu recetario histórico.</p>
+            </div>
+
+            <div class="search-input-row">
+              <div class="search-input-wrap">
+                <span class="search-ico" aria-hidden="true">🔍</span>
+                <label for="global-search-input" class="sr-only">Buscar platos, ingredientes o utensilios</label>
+                <input
+                  id="global-search-input"
+                  type="search"
+                  class="search-input"
+                  placeholder="Ej.: salmón, pollo, airfryer, garbanzos, Mario Ortiz..."
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+                <button id="btn-clear-search" type="button" class="clear-search-btn hidden" aria-label="Limpiar búsqueda">✕</button>
+              </div>
+            </div>
+
+            <div id="search-filter-pills" class="filter-pills" role="group" aria-label="Filtros rápidos de búsqueda"></div>
+            <div id="search-summary" class="search-summary"></div>
+          </div>
+
+          <div id="search-results" class="search-results"></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p><strong>Starky Menús</strong> · Planificación semanal, control lipídico (&lt;18 g sat/día · 0 % queso) y aprovechamiento sin desperdicio.</p>
+      <p id="footer-meta" class="footer-meta"></p>
+    </footer>
+  </div>
+
+  <!-- Historial Drawer -->
+  <div id="history-backdrop" class="drawer-backdrop hidden" aria-hidden="true">
+    <aside id="history-drawer" class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="history-drawer-title">
+      <div class="drawer-head">
+        <div>
+          <h2 id="history-drawer-title">🗓️ Historial de Semanas</h2>
+          <p id="history-drawer-sub" class="muted-text"></p>
+        </div>
+        <button id="btn-close-history" type="button" class="icon-btn" aria-label="Cerrar historial">✕ Cerrar</button>
+      </div>
+      <div id="history-list" class="history-list"></div>
+    </aside>
+  </div>
+
+  <!-- Confirm Reset Shopping List Modal -->
+  <div id="confirm-backdrop" class="modal-backdrop hidden" aria-hidden="true">
+    <div id="confirm-dialog" class="modal-card" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+      <h3 id="confirm-title">↺ Reiniciar lista de la compra</h3>
+      <p id="confirm-desc" class="muted-text">Se desmarcarán todos los productos comprados de esta semana en este dispositivo.</p>
+      <div class="modal-actions">
+        <button id="btn-confirm-cancel" type="button" class="btn-secondary">Cancelar</button>
+        <button id="btn-confirm-ok" type="button" class="btn-danger">Sí, reiniciar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Offline / local file fallback data script (optional if fetch succeeds) -->
+  <script src="./data/menus-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

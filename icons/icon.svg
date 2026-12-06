@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Starky Menús">
+  <defs>
+    <linearGradient id="emeraldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="52%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7f3d0" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="bowlGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#ecfdf5" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded emerald badge -->
+  <rect width="512" height="512" rx="112" fill="url(#emeraldBg)" />
+
+  <!-- Subtle inner halo -->
+  <circle cx="256" cy="256" r="196" fill="#ffffff" fill-opacity="0.08" />
+
+  <!-- Fresh culinary leaves above bowl -->
+  <path d="M256 220 C256 154, 304 114, 366 122 C360 182, 316 226, 256 220 Z" fill="url(#leafGrad)" />
+  <path d="M256 220 C216 170, 174 146, 138 158 C148 206, 194 234, 256 220 Z" fill="#6ee7b7" fill-opacity="0.92" />
+  <path d="M256 218 C286 184, 322 158, 352 138" fill="none" stroke="#065f46" stroke-width="6" stroke-linecap="round" stroke-opacity="0.55" />
+
+  <!-- Warm steam / sparkle accent -->
+  <circle cx="212" cy="122" r="10" fill="#fde68a" />
+  <circle cx="256" cy="100" r="14" fill="#fef3c7" />
+
+  <!-- Bowl body -->
+  <path d="M104 246 H408 C408 338, 344 396, 256 396 C168 396, 104 338, 104 246 Z" fill="url(#bowlGrad)" />
+  <!-- Bowl rim -->
+  <rect x="92" y="230" width="328" height="28" rx="14" fill="#ffffff" />
+  <!-- Bowl base -->
+  <rect x="192" y="392" width="128" height="22" rx="11" fill="#d1fae5" />
+
+  <!-- Subtle emerald accent wave inside bowl -->
+  <path d="M148 292 Q256 332 364 292" fill="none" stroke="#10b981" stroke-width="10" stroke-linecap="round" stroke-opacity="0.45" />
+</svg>
