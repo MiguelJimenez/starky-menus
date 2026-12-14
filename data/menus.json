@@ -1,18 +1,882 @@
 {
   "schema_version": 1,
   "app_titulo": "Starky Menús",
-  "generado_en": "2026-12-06T12:07:13Z",
-  "semana_actual_id": "2026-W50",
-  "total_semanas": 6,
+  "generado_en": "2026-12-14T21:40:29Z",
+  "semana_actual_id": "2026-W51",
+  "total_semanas": 7,
   "utensilios_disponibles": [
+    "Airfryer",
     "Sartén",
     "Microondas",
     "Olla",
     "Mambo",
-    "Airfryer",
     "Sin cocción"
   ],
   "semanas": [
+    {
+      "id": "2026-W51",
+      "semana_iso": 51,
+      "anio": 2026,
+      "titulo": "Menú Semanal de Cenas · Semana 51 (2026 · 1 Persona · 100 % Poké Bowls)",
+      "subtitulo": "Martes 15 a Domingo 20 de Diciembre de 2026 (Puertollano · Jueves 17 libre por cine y fútbol)",
+      "rango": "2026-12-15 al 2026-12-20",
+      "rango_legible": "Martes 15 a Domingo 20 de Diciembre de 2026 (Puertollano · Jueves 17 libre por cine y fútbol)",
+      "comensales": 1,
+      "comensales_texto": "1 persona",
+      "tomas_planificadas": [
+        "cena"
+      ],
+      "dias_planificados": 5,
+      "total_platos": 5,
+      "ubicacion_resumen": "Estancia · cocina básica",
+      "equipamiento_resumen": "Cosori Dual Blaze TwinFry 10L (arranque en frío sobre papel protector + volteo al 50 %), sartén y microondas (1 min para vasitos Sabroz)",
+      "criterios_resumen": "0 % QUESO en todas las recetas · Grasas saturadas < 18,0 g/día · 0 carnes rojas en toda la semana · 2 noches de Omega-3 marino (salmón fresco) + 2 noches hiperproteicas de taquitos de pollo (360 g/noche) + 1 noche ligera de langostinos · Catálogo Mercadona real Puertollano.",
+      "utensilios": [
+        "Airfryer",
+        "Sartén",
+        "Microondas",
+        "Olla"
+      ],
+      "badges": [
+        "1 persona",
+        "5 platos",
+        "Airfryer",
+        "Sartén",
+        "0% queso",
+        "<18g sat/día"
+      ],
+      "stock_propio": [
+        {
+          "emoji": "🥢",
+          "item": "Salsa de soja",
+          "detalle": "En despensa (Martes teriyaki, Miércoles vinagreta salmón y Domingo aliño langostinos)."
+        },
+        {
+          "emoji": "🍯",
+          "item": "Miel",
+          "detalle": "En despensa (Martes salsa teriyaki y Viernes marinado del pollo especiado)."
+        },
+        {
+          "emoji": "🟡",
+          "item": "Mostaza",
+          "detalle": "En despensa (Martes salsa teriyaki y Domingo aliño de langostinos)."
+        },
+        {
+          "emoji": "🫛",
+          "item": "Edamame",
+          "detalle": "En congelador (Miércoles pokebol salmón y Domingo poké langostinos)."
+        }
+      ],
+      "preparaciones_base": [],
+      "aprovechamiento": [
+        {
+          "bloque": "Escalopín de salmón fresco",
+          "dias": "Martes Cena (2 uds) + Miércoles Cena (2 uds)",
+          "envase": "ID 87203 · Bandeja 350 g (4 uds)",
+          "aprovechamiento": "175 g/noche · 100 % liquidada en 24–36 h sin congelar",
+          "proteina": ""
+        },
+        {
+          "bloque": "Taquitos de pollo",
+          "dias": "Viernes Cena (1 band.) + Sábado Cena (1 band.)",
+          "envase": "ID 17564 · 2 bandejas × 360 g",
+          "aprovechamiento": "360 g/noche · 100 % liquidadas (congelar si compras el martes y bajar a nevera la víspera)",
+          "proteina": ""
+        },
+        {
+          "bloque": "Langostino cocido y pelado",
+          "dias": "Domingo Cena (sin caducidad)",
+          "envase": "ID 24477 · Bandeja ~220 g (cong.)",
+          "aprovechamiento": "~220 g · 100 % liquidada",
+          "proteina": ""
+        },
+        {
+          "bloque": "Arroz basmati Sabroz 1 min",
+          "dias": "Martes Cena (1) + Miércoles Cena (1)",
+          "envase": "ID 22280 · Pack-2 (250 g)",
+          "aprovechamiento": "125 g/noche · 100 % liquidado",
+          "proteina": ""
+        },
+        {
+          "bloque": "Arroz integral Sabroz 1 min",
+          "dias": "Viernes Cena (1)",
+          "envase": "ID 22281 · Pack-2 (250 g)",
+          "aprovechamiento": "125 g (2.º vasito cerrado en despensa)",
+          "proteina": ""
+        },
+        {
+          "bloque": "Quinoa blanca y roja Sabroz",
+          "dias": "Sábado Cena (1) + Domingo Cena (1)",
+          "envase": "ID 22278 · Pack-2 (250 g)",
+          "aprovechamiento": "125 g/noche · 100 % liquidado",
+          "proteina": ""
+        },
+        {
+          "bloque": "Aguacate a granel",
+          "dias": "Martes Cena (1/2) + Viernes Cena (1/2)",
+          "envase": "ID 3830 · 1 pieza (~200 g)",
+          "aprovechamiento": "100 % liquidado (formato a granel obligatorio)",
+          "proteina": ""
+        },
+        {
+          "bloque": "Mango fresco",
+          "dias": "Viernes Cena (1/2) + Domingo Cena (1/2)",
+          "envase": "ID 3050 · 1 pieza (~580 g)",
+          "aprovechamiento": "100 % liquidado",
+          "proteina": ""
+        },
+        {
+          "bloque": "Tomates cherry pera kumato",
+          "dias": "Miércoles (100 g) + Viernes (100 g) + Sábado (100 g)",
+          "envase": "ID 69930 · Bandeja 300 g",
+          "aprovechamiento": "100 % liquidada",
+          "proteina": ""
+        },
+        {
+          "bloque": "Pepino",
+          "dias": "Martes, Miércoles, Viernes, Sábado y Domingo (1/2/noche)",
+          "envase": "ID 69584 · 3 piezas (ceil(2,5))",
+          "aprovechamiento": "Liquidado en las 5 cenas",
+          "proteina": ""
+        },
+        {
+          "bloque": "Limón y Lima",
+          "dias": "Limón: Martes (1/2) + Miércoles (1/2) · Lima: Viernes (1)",
+          "envase": "ID 3210 (1) + ID 3897 (1)",
+          "aprovechamiento": "100 % liquidados",
+          "proteina": ""
+        }
+      ],
+      "dias": [
+        {
+          "id": "2026-W51-d1",
+          "dia": "Martes",
+          "fecha": "15/12",
+          "titulo_dia": "Martes 15/12",
+          "libre": false,
+          "estado": "",
+          "tomas": [
+            {
+              "id": "2026-W51-d1-cena",
+              "tipo": "cena",
+              "tipo_label": "Cena",
+              "emoji": "🐟",
+              "titulo": "Poké Bowl de Salmón estilo Teriyaki Saludable (Omega-3)",
+              "etiqueta_extra": "",
+              "libre": false,
+              "nota_libre": "",
+              "autor": "Noelia Estévez",
+              "fuente": "@healthycookingwith · IG DbYjyLKokjZ",
+              "utensilios": [
+                "Airfryer",
+                "Sartén",
+                "Microondas"
+              ],
+              "tiempo": "~15 min",
+              "ingredientes": [
+                "1/2 bandeja de Escalopín de salmón (175 g, 2 uds · ID 87203).",
+                "1 vasito de Arroz cocido basmati Sabroz (125 g · ID 22280).",
+                "1/2 aguacate a granel (ID 3830) y 1/2 pepino (ID 69584).",
+                "Salsa teriyaki original: 2–3 cdas de Salsa de soja [En casa · 0,00 €], 1 cda de Miel [En casa · 0,00 €], 1 diente de ajo morado picado (ID 69297), 1 cdta de Mostaza [En casa · 0,00 €], zumo de 1/2 limón (ID 3210) y 125 ml de agua con 1 cda de Harina fina de maíz / maicena (ID 9588)."
+              ],
+              "elaboracion": [
+                "Corta los 2 escalopines en dados y dóralos 2–3 min en sartén con 1 flús de spray AOVE (ID 4718) hasta dejarlos jugosos; retira a un plato. (Alternativa Cosori: sobre papel protector, arranque en frío sin precalentar, Air Fry 190 ºC · 10 min, volteo al minuto 5).",
+                "En la misma sartén añade la salsa de soja, ajo picado, miel, mostaza y zumo de medio limón; disuelve bien y suma los 125 ml de agua con la cucharada de maicena.",
+                "Lleva a fuego medio removiendo 2–3 min hasta que espese y reincorpora el salmón para glasearlo.",
+                "Calienta el vasito de arroz basmati 1 min en el microondas y monta el bol con el arroz, el salmón teriyaki, el pepino en rodajas y el medio aguacate."
+              ],
+              "hardware_notas": [
+                "Sartén (o Cosori TwinFry 10L + sartén para reducir salsa) + microondas (1 min) (~15 min).",
+                "Corta los 2 escalopines en dados y dóralos 2–3 min en sartén con 1 flús de spray AOVE (ID 4718) hasta dejarlos jugosos; retira a un plato. (Alternativa Cosori: sobre papel protector, arranque en frío sin precalentar, Air Fry 190 ºC · 10 min, volteo al minuto 5)."
+              ],
+              "adaptaciones": "",
+              "macros": {
+                "kcal": 625,
+                "prot_g": 41.0,
+                "hc_g": null,
+                "grasas_g": null,
+                "sat_g": 5.5,
+                "semaforo": "verde",
+                "texto": "~625 kcal · 41,0 g proteína · 5,5 g sat (🟢 Verde)."
+              },
+              "search_text": "martes 15 12 cena poke bowl de salmon estilo teriyaki saludable omega 3 noelia estevez healthycookingwith ig dbyjylkokjz airfryer sarten microondas 1 2 bandeja de escalopin de salmon 175 g 2 uds id 87203 1 vasito de arroz cocido basmati sabroz 125 g id 22280 1 2 aguacate a granel id 3830 y 1 2 pepino id 69584 salsa teriyaki original 2 3 cdas de salsa de soja en casa 0 00 1 cda de miel en casa 0 00 1 diente de ajo morado picado id 69297 1 cdta de mostaza en casa 0 00 zumo de 1 2 limon id 3210 y 125 ml de agua con 1 cda de harina fina de maiz maicena id 9588"
+            }
+          ]
+        },
+        {
+          "id": "2026-W51-d2",
+          "dia": "Miércoles",
+          "fecha": "16/12",
+          "titulo_dia": "Miércoles 16/12",
+          "libre": false,
+          "estado": "",
+          "tomas": [
+            {
+              "id": "2026-W51-d2-cena",
+              "tipo": "cena",
+              "tipo_label": "Cena",
+              "emoji": "🐟",
+              "titulo": "Pokebol de Salmón en Cosori con Edamame, Maíz y Cherrys (Omega-3)",
+              "etiqueta_extra": "",
+              "libre": false,
+              "nota_libre": "",
+              "autor": "Mario Ortiz",
+              "fuente": "Libro «Más de 80 recetas fáciles», pág. 108",
+              "utensilios": [
+                "Airfryer",
+                "Olla",
+                "Microondas"
+              ],
+              "tiempo": "~12 min",
+              "ingredientes": [
+                "1/2 bandeja restante de Escalopín de salmón (175 g, 2 uds · ID 87203 → bandeja 100 % liquidada).",
+                "1 vasito restante de Arroz cocido basmati Sabroz (125 g · ID 22280 → pack 100 % liquidado).",
+                "~100 g de Edamame desgranado [En casa · 0,00 €], 1 latita pequeña de Maíz dulce (75 g · ID 16714), 1/3 bandeja de Tomates cherry pera kumato (~100 g · ID 69930) y 1/2 pepino (ID 69584).",
+                "Vinagreta original: 5–10 ml de AOVE (1 cdta–1 cda), zumo de 1/2 limón restante (ID 3210 → limón liquidado), 1 cda de Salsa de soja [En casa · 0,00 €], pizca de ajo granulado (ID 86656) y 1 cdta de jengibre molido (ID 34149)."
+              ],
+              "elaboracion": [
+                "Coloca los 2 escalopines sobre papel protector en la cesta (piel hacia abajo), con un toque de la vinagreta o 1 flús de spray AOVE. Arranque en frío directo (0 precalentamiento): modo Air Fry · 190 ºC · 10 min, volteo obligatorio al minuto 5.",
+                "Mientras se cocina el salmón, cuece/calienta el edamame 3–4 min, calienta el vasito de arroz basmati 1 min al microondas y corta los cherrys y el pepino.",
+                "Monta el poké bol con arroz, edamame, maíz escurrido, cherrys, pepino y el salmón troceado; riega con el resto de la vinagreta de soja, limón, jengibre y ajo."
+              ],
+              "hardware_notas": [
+                "Cosori Dual Blaze TwinFry 10L + microondas (~12 min).",
+                "Elaboración (Cosori TwinFry 10L)",
+                "Coloca los 2 escalopines sobre papel protector en la cesta (piel hacia abajo), con un toque de la vinagreta o 1 flús de spray AOVE. Arranque en frío directo (0 precalentamiento): modo Air Fry · 190 ºC · 10 min, volteo obligatorio al minuto 5."
+              ],
+              "adaptaciones": "se utiliza edamame congelado de stock propio en lugar de conserva (no existe en lata en Mercadona), vasito de arroz basmati 1 min para liquidar el pack del martes y cocción del salmón en Cosori amparada en la nota original de Mario Ortiz",
+              "macros": {
+                "kcal": 640,
+                "prot_g": 46.0,
+                "hc_g": null,
+                "grasas_g": null,
+                "sat_g": 5.1,
+                "semaforo": "verde",
+                "texto": "~640 kcal · 46,0 g proteína · 5,1 g sat (🟢 Verde)."
+              },
+              "search_text": "miercoles 16 12 cena pokebol de salmon en cosori con edamame maiz y cherrys omega 3 mario ortiz libro mas de 80 recetas faciles pag 108 airfryer olla microondas 1 2 bandeja restante de escalopin de salmon 175 g 2 uds id 87203 bandeja 100 liquidada 1 vasito restante de arroz cocido basmati sabroz 125 g id 22280 pack 100 liquidado 100 g de edamame desgranado en casa 0 00 1 latita pequena de maiz dulce 75 g id 16714 1 3 bandeja de tomates cherry pera kumato 100 g id 69930 y 1 2 pepino id 69584 vinagreta original 5 10 ml de aove 1 cdta 1 cda zumo de 1 2 limon restante id 3210 limon liquidado 1 cda de salsa de soja en casa 0 00 pizca de ajo granulado id 86656 y 1 cdta de jengibre molido id 34149 se utiliza edamame congelado de stock propio en lugar de conserva no existe en lata en mercadona vasito de arroz basmati 1 min para liquidar el pack del martes y coccion del salmon en cosori amparada en la nota original de mario ortiz"
+            }
+          ]
+        },
+        {
+          "id": "2026-W51-d3",
+          "dia": "Jueves",
+          "fecha": "17/12",
+          "titulo_dia": "Jueves 17/12 · 🎬⚽ Cine y Fútbol (Libre · Fuera de cesta)",
+          "libre": true,
+          "estado": "Cena pedida fuera. Sin compra ni cocinado. Si pides fuera, priorizar poké, sushi o 1 burger en pan rústico sin queso mantiene controlado el LDL (< 18 g sat) y la hierro.",
+          "tomas": []
+        },
+        {
+          "id": "2026-W51-d4",
+          "dia": "Viernes",
+          "fecha": "18/12",
+          "titulo_dia": "Viernes 18/12",
+          "libre": false,
+          "estado": "",
+          "tomas": [
+            {
+              "id": "2026-W51-d4-cena",
+              "tipo": "cena",
+              "tipo_label": "Cena",
+              "emoji": "🍗",
+              "titulo": "Bowl de Pollo Especiado en Cosori y Salsa de Mango (Hiperproteico · Ultra-limpio)",
+              "etiqueta_extra": "",
+              "libre": false,
+              "nota_libre": "",
+              "autor": "Noelia Estévez",
+              "fuente": "@healthycookingwith · IG DVg5O8siLge",
+              "utensilios": [
+                "Airfryer",
+                "Microondas"
+              ],
+              "tiempo": "~15 min",
+              "ingredientes": [
+                "1 bandeja entera de Taquitos de pollo (360 g · ID 17564 · si compraste el martes, descongelar en nevera desde el jueves noche).",
+                "Marinado original: sal, pimentón dulce (ID 60573), orégano (ID 5598), 1 diente de ajo morado picado (ID 69297), 1 cdta de Miel [En casa · 0,00 €] y 1–2 flús de spray AOVE (ID 4718).",
+                "1 vasito de Arroz cocido integral Sabroz (125 g · ID 22281).",
+                "1/2 mango maduro (ID 3050 — reserva la otra mitad en táper cerrado para el domingo), 1/2 aguacate restante (ID 3830 → aguacate 100 % liquidado), 1/3 bandeja de Tomates cherry (~100 g · ID 69930), 1/2 pepino (ID 69584), 1/4 cebolla roja (ID 69162), zumo de 1 lima (ID 3897) y perejil (ID 5599)."
+              ],
+              "elaboracion": [
+                "Mezcla los 360 g de taquitos de pollo con el marinado de especias, ajo, miel y spray AOVE.",
+                "Coloca sobre papel protector en la Cosori con arranque en frío (0 precalentamiento): modo Air Fry · 195 ºC · 12 min, agitar/voltear obligatoriamente al minuto 6.",
+                "Salsa de mango original: tritura la mitad del trozo de mango del viernes (deja la otra parte en dados para el bol) con zumo de media lima, sal, pimienta y un chorrito de agua hasta lograr textura cremosa.",
+                "Aliña el tomate cherry, pepino y cebolla roja con perejil y la otra media lima; calienta el vasito de arroz integral 1 min y monta el bol con arroz, verduras, dados de mango, aguacate, pollo crujiente y la salsa de mango por encima."
+              ],
+              "hardware_notas": [
+                "Cosori Dual Blaze TwinFry 10L + microondas + batidora/vaso (~15 min).",
+                "Elaboración (Cosori TwinFry 10L)",
+                "Coloca sobre papel protector en la Cosori con arranque en frío (0 precalentamiento): modo Air Fry · 195 ºC · 12 min, agitar/voltear obligatoriamente al minuto 6."
+              ],
+              "adaptaciones": "se utiliza 1 bandeja completa de Taquitos de pollo (360 g · ID 17564) por petición expresa de, cocinados en Cosori TwinFry 10L con spray AOVE, y tomates cherry (ID 69930) en lugar de tomate ensalada para unificar frescos",
+              "macros": {
+                "kcal": 840,
+                "prot_g": 86.0,
+                "hc_g": null,
+                "grasas_g": null,
+                "sat_g": 3.2,
+                "semaforo": "verde",
+                "texto": "~840 kcal · 86,0 g proteína · 3,2 g sat (🟢 Ultra-limpio post-jueves)."
+              },
+              "search_text": "viernes 18 12 cena bowl de pollo especiado en cosori y salsa de mango hiperproteico ultra limpio noelia estevez healthycookingwith ig dvg5o8silge airfryer microondas 1 bandeja entera de taquitos de pollo 360 g id 17564 si compraste el martes descongelar en nevera desde el jueves noche marinado original sal pimenton dulce id 60573 oregano id 5598 1 diente de ajo morado picado id 69297 1 cdta de miel en casa 0 00 y 1 2 flus de spray aove id 4718 1 vasito de arroz cocido integral sabroz 125 g id 22281 1 2 mango maduro id 3050 reserva la otra mitad en taper cerrado para el domingo 1 2 aguacate restante id 3830 aguacate 100 liquidado 1 3 bandeja de tomates cherry 100 g id 69930 1 2 pepino id 69584 1 4 cebolla roja id 69162 zumo de 1 lima id 3897 y perejil id 5599 se utiliza 1 bandeja completa de taquitos de pollo 360 g id 17564 por peticion expresa de cocinados en cosori twinfry 10l con spray aove y tomates cherry id 69930 en lugar de tomate ensalada para unificar frescos"
+            }
+          ]
+        },
+        {
+          "id": "2026-W51-d5",
+          "dia": "Sábado",
+          "fecha": "19/12",
+          "titulo_dia": "Sábado 19/12",
+          "libre": false,
+          "estado": "",
+          "tomas": [
+            {
+              "id": "2026-W51-d5-cena",
+              "tipo": "cena",
+              "tipo_label": "Cena",
+              "emoji": "🍗",
+              "titulo": "Bowl de Quinoa, Pollo en Cosori y Salsa de Yogur (0 % Queso · Hiperproteico)",
+              "etiqueta_extra": "",
+              "libre": false,
+              "nota_libre": "",
+              "autor": "Mario Ortiz",
+              "fuente": "Recetario Mensual Septiembre 2024, pág. 7",
+              "utensilios": [
+                "Airfryer",
+                "Microondas"
+              ],
+              "tiempo": "~14 min",
+              "ingredientes": [
+                "2.ª bandeja entera de Taquitos de pollo (360 g · ID 17564 · descongelar desde el viernes noche si se congeló → pollo 100 % liquidado).",
+                "1 vasito de Quinoa cocida blanca y roja Sabroz (125 g · ID 22278).",
+                "1/3 bandeja restante de Tomates cherry pera kumato (~100 g · ID 69930 → bandeja 100 % liquidada) y 1/2 pepino (ID 69584).",
+                "Salsa de yogur original (0 % queso): 1 tarrina (125 g) de Yogur griego natural ligero Hacendado (ID 52421), sal, orégano (ID 5598), ajo granulado (ID 86656), cebolla en polvo (ID 34138) y 5 ml (1 cdta) de AOVE."
+              ],
+              "elaboracion": [
+                "Salpimenta los 360 g de taquitos de pollo con 1 flús de spray AOVE (ID 4718) y cocínalos sobre papel protector con arranque en frío (0 precalentamiento): modo Air Fry · 195 ºC · 12 min, agitar/voltear obligatoriamente al minuto 6.",
+                "Mezcla en un cuenco la tarrina de yogur griego ligero con el orégano, ajo granulado, cebolla en polvo, sal y la cucharadita de AOVE.",
+                "Calienta el vasito de quinoa 1 min en el microondas, corta los cherrys y el pepino, monta el bowl y corona con la salsa de yogur."
+              ],
+              "hardware_notas": [
+                "Cosori Dual Blaze TwinFry 10L + microondas (~14 min).",
+                "Elaboración (Cosori TwinFry 10L)",
+                "Salpimenta los 360 g de taquitos de pollo con 1 flús de spray AOVE (ID 4718) y cocínalos sobre papel protector con arranque en frío (0 precalentamiento): modo Air Fry · 195 ºC · 12 min, agitar/voltear obligatoriamente al minuto 6."
+              ],
+              "adaptaciones": "se utiliza 1 bandeja completa de Taquitos de pollo (360 g · ID 17564) por petición expresa de, cocinados en Cosori TwinFry 10L, y tomates cherry unificados de la bandeja semanal (ID 69930)",
+              "macros": {
+                "kcal": 695,
+                "prot_g": 88.0,
+                "hc_g": null,
+                "grasas_g": null,
+                "sat_g": 4.0,
+                "semaforo": "verde",
+                "texto": "~695 kcal · 88,0 g proteína · 4,0 g sat (🟢 Verde sobrado fin de semana)."
+              },
+              "search_text": "sabado 19 12 cena bowl de quinoa pollo en cosori y salsa de yogur 0 queso hiperproteico mario ortiz recetario mensual septiembre 2024 pag 7 airfryer microondas 2 a bandeja entera de taquitos de pollo 360 g id 17564 descongelar desde el viernes noche si se congelo pollo 100 liquidado 1 vasito de quinoa cocida blanca y roja sabroz 125 g id 22278 1 3 bandeja restante de tomates cherry pera kumato 100 g id 69930 bandeja 100 liquidada y 1 2 pepino id 69584 salsa de yogur original 0 queso 1 tarrina 125 g de yogur griego natural ligero hacendado id 52421 sal oregano id 5598 ajo granulado id 86656 cebolla en polvo id 34138 y 5 ml 1 cdta de aove se utiliza 1 bandeja completa de taquitos de pollo 360 g id 17564 por peticion expresa de cocinados en cosori twinfry 10l y tomates cherry unificados de la bandeja semanal id 69930"
+            }
+          ]
+        },
+        {
+          "id": "2026-W51-d6",
+          "dia": "Domingo",
+          "fecha": "20/12",
+          "titulo_dia": "Domingo 20/12",
+          "libre": false,
+          "estado": "",
+          "tomas": [
+            {
+              "id": "2026-W51-d6-cena",
+              "tipo": "cena",
+              "tipo_label": "Cena",
+              "emoji": "🦐",
+              "titulo": "Poké Bowl de Langostinos, Mango, Edamame y Sésamo (Cierre Ligero)",
+              "etiqueta_extra": "",
+              "libre": false,
+              "nota_libre": "",
+              "autor": "Plan auxiliar HTML/MD Cenas_Airfryer_y_Bowls_Sin_Queso.pdf",
+              "fuente": "sin autoría humana verificada",
+              "utensilios": [
+                "Microondas"
+              ],
+              "tiempo": "~10 min",
+              "ingredientes": [
+                "1 bandeja de Langostino cocido y pelado Hacendado ultracongelado (~220 g · ID 24477 · descongelar en nevera desde la mañana o bajo chorro de agua fría 10 min → 100 % liquidada).",
+                "1 vasito restante de Quinoa cocida blanca y roja Sabroz (125 g · ID 22278 → pack 100 % liquidado).",
+                "1/2 mango restante en dados (ID 3050 → mango 100 % liquidado), 1/2 pepino (ID 69584), ~60 g de Zanahoria en tiras escurrida (ID 13328), 1/4 cebolla roja picada fina (ID 69162), ~75 g de Edamame [En casa · 0,00 €] y 1 cdta de Semillas de sésamo tostado (ID 34964).",
+                "Aliño original: 1 cda de Salsa de soja [En casa · 0,00 €], 1 cdta de AOVE (5 ml) y 1 cdta de Mostaza [En casa · 0,00 €]."
+              ],
+              "elaboracion": [
+                "Calienta el vasito de quinoa 1 min en el microondas y déjalo templar en el bol.",
+                "Distribuye por secciones los langostinos descongelados y secos, los dados de mango, el pepino en rodajas, la zanahoria en tiras, el edamame y la cebolla roja picada.",
+                "Emulsiona la soja, el AOVE y la mostaza en un vaso, riega el poké y termina espolvoreando las semillas de sésamo tostado."
+              ],
+              "hardware_notas": [
+                "Sin cocción / microondas (1 min) (~10 min)."
+              ],
+              "adaptaciones": "sustitución de piña por la 2.ª mitad del mango fresco del viernes (ID 3050) confirmada por para residuo cero, añadiendo un puñado de edamame de stock propio",
+              "macros": {
+                "kcal": 515,
+                "prot_g": 52.0,
+                "hc_g": null,
+                "grasas_g": null,
+                "sat_g": 1.4,
+                "semaforo": "verde",
+                "texto": "~515 kcal · 52,0 g proteína · 1,4 g sat (🟢 Ultra-ligero cierre de semana)."
+              },
+              "search_text": "domingo 20 12 cena poke bowl de langostinos mango edamame y sesamo cierre ligero plan auxiliar html md cenas airfryer y bowls sin queso pdf sin autoria humana verificada microondas 1 bandeja de langostino cocido y pelado hacendado ultracongelado 220 g id 24477 descongelar en nevera desde la manana o bajo chorro de agua fria 10 min 100 liquidada 1 vasito restante de quinoa cocida blanca y roja sabroz 125 g id 22278 pack 100 liquidado 1 2 mango restante en dados id 3050 mango 100 liquidado 1 2 pepino id 69584 60 g de zanahoria en tiras escurrida id 13328 1 4 cebolla roja picada fina id 69162 75 g de edamame en casa 0 00 y 1 cdta de semillas de sesamo tostado id 34964 alino original 1 cda de salsa de soja en casa 0 00 1 cdta de aove 5 ml y 1 cdta de mostaza en casa 0 00 sustitucion de pina por la 2 a mitad del mango fresco del viernes id 3050 confirmada por para residuo cero anadiendo un punado de edamame de stock propio"
+            }
+          ]
+        }
+      ],
+      "balance_nota": "Referencia del bloque fijo diario: Desayuno (430 kcal · 38 g P · 4,5 g sat) + café media mañana (60 kcal · 0,8 g sat; con pincho tortilla L–V +170 kcal · +2,2 g sat) + café post-comida (60 kcal · 0,8 g sat) + 2 postres +Proteínas (189 kcal · 22 g P · 2,2 g sat; con 3.er postre +1,8 g sat). Margen estimado asumiendo comida estándar limpia (~4,0 g sat).",
+      "balance_diario": [
+        {
+          "dia": "Martes 15/12",
+          "toma": "Cena",
+          "racion": "2 escalopines salmón (175 g) + 125 g basmati + 1/2 aguacate + pepino + teriyaki",
+          "macros_texto": "625 kcal · 41,0 g P · 5,5 g sat",
+          "total_sat_dia": "17,8 g (mantener comida limpia ≤ 4 g sat)",
+          "sat_num": 5.5,
+          "semaforo": "verde"
+        },
+        {
+          "dia": "Miércoles 16/12",
+          "toma": "Cena",
+          "racion": "2 escalopines salmón (175 g) + 125 g basmati + edamame + maíz + cherrys + pepino",
+          "macros_texto": "640 kcal · 46,0 g P · 5,1 g sat",
+          "total_sat_dia": "17,4 g (mantener comida limpia ≤ 4 g sat)",
+          "sat_num": 5.1,
+          "semaforo": "verde"
+        },
+        {
+          "dia": "Jueves 17/12",
+          "toma": "Cine + Fútbol",
+          "racion": "Libre fuera de cesta",
+          "macros_texto": "—",
+          "total_sat_dia": "—",
+          "sat_num": null,
+          "semaforo": "libre"
+        },
+        {
+          "dia": "Viernes 18/12",
+          "toma": "Cena",
+          "racion": "1 band. entera taquitos pollo (360 g) + 125 g arroz int. + 1/2 mango + 1/2 aguacate",
+          "macros_texto": "840 kcal · 86,0 g P · 3,2 g sat",
+          "total_sat_dia": "15,5 g (con tortilla L–V: 17,7 g 🟢)",
+          "sat_num": 3.2,
+          "semaforo": "verde"
+        },
+        {
+          "dia": "Sábado 19/12",
+          "toma": "Cena",
+          "racion": "1 band. entera taquitos pollo (360 g) + 125 g quinoa + cherrys + 125 g yogur ligero",
+          "macros_texto": "695 kcal · 88,0 g P · 4,0 g sat",
+          "total_sat_dia": "16,3 g (fin de semana sin tortilla)",
+          "sat_num": 4.0,
+          "semaforo": "verde"
+        },
+        {
+          "dia": "Domingo 20/12",
+          "toma": "Cena",
+          "racion": "1 band. langostinos cocidos (220 g) + 125 g quinoa + 1/2 mango + edamame + sésamo",
+          "macros_texto": "515 kcal · 52,0 g P · 1,4 g sat",
+          "total_sat_dia": "13,7 g (cierre ultra-limpio)",
+          "sat_num": 1.4,
+          "semaforo": "verde"
+        }
+      ],
+      "lista_compra": {
+        "total_estimado": 41.93,
+        "total_estimado_texto": "41,93 €",
+        "total_items": 30,
+        "subtotales": [
+          {
+            "label": "Subtotal Cesta Principal del Menú (19 refs / 22 uds)",
+            "importe": 38.43,
+            "texto": "38,43 €"
+          },
+          {
+            "label": "Subtotal Especias y AOVE (si faltan los 8)",
+            "importe": 13.69,
+            "texto": "13,69 €"
+          },
+          {
+            "label": "Subtotal Postres +Proteínas (1 pack vainilla + 1 pack choco)",
+            "importe": 3.5,
+            "texto": "3,50 €"
+          }
+        ],
+        "despensa_nota": [
+          "Salsa de soja (Martes, Miércoles y Domingo)",
+          "Miel (Martes y Viernes)",
+          "Mostaza (Martes y Domingo)",
+          "Edamame (Miércoles y Domingo)"
+        ],
+        "items": [
+          {
+            "id_check": "2026-W51-87203",
+            "grupo": "Cesta del Menú",
+            "categoria": "Pescadería",
+            "nombre": "Escalopín de salmón",
+            "mercadona_id": "87203",
+            "cantidad": "1 bandeja (350 g · 4 uds)",
+            "dias_uso": "Martes (2) + Miércoles (2) (100 %)",
+            "precio_texto": "8,75 €",
+            "precio_num": 8.75,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-17564",
+            "grupo": "Cesta del Menú",
+            "categoria": "Carnicería (Aves)",
+            "nombre": "Taquitos de pollo",
+            "mercadona_id": "17564",
+            "cantidad": "2 bandejas (2 × 360 g)",
+            "dias_uso": "Viernes (1) + Sábado (1) (100 %)",
+            "precio_texto": "5,40 €",
+            "precio_num": 5.4,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-24477",
+            "grupo": "Cesta del Menú",
+            "categoria": "Congelados (Marisco)",
+            "nombre": "Langostino cocido y pelado Hacendado ultracongelado",
+            "mercadona_id": "24477",
+            "cantidad": "1 bandeja (~220 g)",
+            "dias_uso": "Domingo (100 %)",
+            "precio_texto": "5,00 €",
+            "precio_num": 5.0,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-22280",
+            "grupo": "Cesta del Menú",
+            "categoria": "Platos preparados",
+            "nombre": "Arroz cocido basmati Sabroz",
+            "mercadona_id": "22280",
+            "cantidad": "1 pack-2 (250 g)",
+            "dias_uso": "Martes (1) + Miércoles (1) (100 %)",
+            "precio_texto": "1,10 €",
+            "precio_num": 1.1,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-22281",
+            "grupo": "Cesta del Menú",
+            "categoria": "Platos preparados",
+            "nombre": "Arroz cocido integral Sabroz",
+            "mercadona_id": "22281",
+            "cantidad": "1 pack-2 (250 g)",
+            "dias_uso": "Viernes (1 · 2.º a despensa)",
+            "precio_texto": "1,05 €",
+            "precio_num": 1.05,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-22278",
+            "grupo": "Cesta del Menú",
+            "categoria": "Platos preparados",
+            "nombre": "Quinoa cocida blanca y roja Sabroz",
+            "mercadona_id": "22278",
+            "cantidad": "1 pack-2 (250 g)",
+            "dias_uso": "Sábado (1) + Domingo (1) (100 %)",
+            "precio_texto": "1,45 €",
+            "precio_num": 1.45,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-3830",
+            "grupo": "Cesta del Menú",
+            "categoria": "Frutería / Verduras",
+            "nombre": "Aguacate (a granel)",
+            "mercadona_id": "3830",
+            "cantidad": "1 pieza (~200 g)",
+            "dias_uso": "Martes (1/2) + Viernes (1/2) (100 %)",
+            "precio_texto": "1,12 €",
+            "precio_num": 1.12,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-3050",
+            "grupo": "Cesta del Menú",
+            "categoria": "Frutería / Verduras",
+            "nombre": "Mango",
+            "mercadona_id": "3050",
+            "cantidad": "1 pieza (~580 g)",
+            "dias_uso": "Viernes (1/2) + Domingo (1/2) (100 %)",
+            "precio_texto": "1,68 €",
+            "precio_num": 1.68,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-69584",
+            "grupo": "Cesta del Menú",
+            "categoria": "Frutería / Verduras",
+            "nombre": "Pepino",
+            "mercadona_id": "69584",
+            "cantidad": "3 piezas (ceil(2,5) · ~190 g/ud)",
+            "dias_uso": "Martes, Miércoles, Viernes, Sábado y Domingo",
+            "precio_texto": "1,05 €",
+            "precio_num": 1.05,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-69930",
+            "grupo": "Cesta del Menú",
+            "categoria": "Frutería / Verduras",
+            "nombre": "Tomates cherry pera kumato",
+            "mercadona_id": "69930",
+            "cantidad": "1 bandeja (300 g)",
+            "dias_uso": "Miércoles + Viernes + Sábado (100 %)",
+            "precio_texto": "1,00 €",
+            "precio_num": 1.0,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-3210",
+            "grupo": "Cesta del Menú",
+            "categoria": "Frutería / Verduras",
+            "nombre": "Limón",
+            "mercadona_id": "3210",
+            "cantidad": "1 pieza (~200 g)",
+            "dias_uso": "Martes (1/2) + Miércoles (1/2) (100 %)",
+            "precio_texto": "0,50 €",
+            "precio_num": 0.5,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-3897",
+            "grupo": "Cesta del Menú",
+            "categoria": "Frutería / Verduras",
+            "nombre": "Lima",
+            "mercadona_id": "3897",
+            "cantidad": "1 pieza (~80 g)",
+            "dias_uso": "Viernes (100 %)",
+            "precio_texto": "0,38 €",
+            "precio_num": 0.38,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-69162",
+            "grupo": "Cesta del Menú",
+            "categoria": "Frutería / Verduras",
+            "nombre": "Cebollas rojas",
+            "mercadona_id": "69162",
+            "cantidad": "1 malla (500 g)",
+            "dias_uso": "Viernes + Domingo",
+            "precio_texto": "1,40 €",
+            "precio_num": 1.4,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-69297",
+            "grupo": "Cesta del Menú",
+            "categoria": "Frutería / Verduras",
+            "nombre": "Ajos morados",
+            "mercadona_id": "69297",
+            "cantidad": "1 malla (250 g)",
+            "dias_uso": "Martes + Viernes",
+            "precio_texto": "1,85 €",
+            "precio_num": 1.85,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-16714",
+            "grupo": "Cesta del Menú",
+            "categoria": "Conservas",
+            "nombre": "Maíz dulce Hacendado",
+            "mercadona_id": "16714",
+            "cantidad": "1 pack-3 latas mini (225 g)",
+            "dias_uso": "Miércoles (1 latita · resto despensa)",
+            "precio_texto": "1,25 €",
+            "precio_num": 1.25,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-13328",
+            "grupo": "Cesta del Menú",
+            "categoria": "Conservas",
+            "nombre": "Zanahoria en tiras Hacendado",
+            "mercadona_id": "13328",
+            "cantidad": "1 tarro (420 g)",
+            "dias_uso": "Domingo (resto nevera)",
+            "precio_texto": "1,30 €",
+            "precio_num": 1.3,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-52421",
+            "grupo": "Cesta del Menú",
+            "categoria": "Yogures y lácteos",
+            "nombre": "Yogur griego natural ligero Hacendado",
+            "mercadona_id": "52421",
+            "cantidad": "1 pack-6 (750 g · 0 % queso)",
+            "dias_uso": "Sábado (1 tarrina 125 g · resto meriendas)",
+            "precio_texto": "1,45 €",
+            "precio_num": 1.45,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-9588",
+            "grupo": "Cesta del Menú",
+            "categoria": "Despensa (Harinas)",
+            "nombre": "Harina fina de maíz Hacendado (maicena)",
+            "mercadona_id": "9588",
+            "cantidad": "1 paquete (400 g)",
+            "dias_uso": "Martes (salsa teriyaki)",
+            "precio_texto": "1,20 €",
+            "precio_num": 1.2,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-34964",
+            "grupo": "Cesta del Menú",
+            "categoria": "Frutos secos / Semillas",
+            "nombre": "Semillas sésamo tostado Hacendado",
+            "mercadona_id": "34964",
+            "cantidad": "1 paquete (150 g)",
+            "dias_uso": "Domingo (+ topping opcional salmón)",
+            "precio_texto": "1,50 €",
+            "precio_num": 1.5,
+            "notas": "Opcional"
+          },
+          {
+            "id_check": "2026-W51-4718",
+            "grupo": "Cesta del Menú",
+            "categoria": "Aceites",
+            "nombre": "Aceite de oliva virgen extra Hacendado Spray",
+            "mercadona_id": "4718",
+            "cantidad": "1 spray (200 ml)",
+            "dias_uso": "Cosori (M, X, V, S) y sartén",
+            "precio_texto": "2,60 €",
+            "precio_num": 2.6,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-4740",
+            "grupo": "Cesta del Menú",
+            "categoria": "Aceites",
+            "nombre": "Aceite de oliva virgen extra Hacendado",
+            "mercadona_id": "4740",
+            "cantidad": "1 botella (1 L)",
+            "dias_uso": "Aliños y salsas (X, V, S, D)",
+            "precio_texto": "4,00 €",
+            "precio_num": 4.0,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-34149",
+            "grupo": "Cesta del Menú",
+            "categoria": "Especias",
+            "nombre": "Jengibre molido Hacendado",
+            "mercadona_id": "34149",
+            "cantidad": "1 bote (49 g)",
+            "dias_uso": "Miércoles (vinagreta salmón)",
+            "precio_texto": "1,60 €",
+            "precio_num": 1.6,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-86656",
+            "grupo": "Cesta del Menú",
+            "categoria": "Especias",
+            "nombre": "Ajo granulado Hacendado",
+            "mercadona_id": "86656",
+            "cantidad": "1 bote (115 g)",
+            "dias_uso": "Miércoles + Sábado (salsa yogur)",
+            "precio_texto": "1,25 €",
+            "precio_num": 1.25,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-34138",
+            "grupo": "Cesta del Menú",
+            "categoria": "Especias",
+            "nombre": "Cebolla en polvo Hacendado",
+            "mercadona_id": "34138",
+            "cantidad": "1 bote (60 g)",
+            "dias_uso": "Sábado (salsa yogur)",
+            "precio_texto": "0,94 €",
+            "precio_num": 0.94,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-60573",
+            "grupo": "Cesta del Menú",
+            "categoria": "Especias",
+            "nombre": "Pimentón dulce Hacendado",
+            "mercadona_id": "60573",
+            "cantidad": "1 bote (75 g)",
+            "dias_uso": "Viernes (pollo especiado)",
+            "precio_texto": "1,30 €",
+            "precio_num": 1.3,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-5598",
+            "grupo": "Cesta del Menú",
+            "categoria": "Especias",
+            "nombre": "Orégano Hacendado",
+            "mercadona_id": "5598",
+            "cantidad": "1 bote (25 g)",
+            "dias_uso": "Viernes (pollo) + Sábado (salsa yogur)",
+            "precio_texto": "1,00 €",
+            "precio_num": 1.0,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-5599",
+            "grupo": "Cesta del Menú",
+            "categoria": "Especias",
+            "nombre": "Perejil Hacendado",
+            "mercadona_id": "5599",
+            "cantidad": "1 bote (18 g)",
+            "dias_uso": "Viernes (ensalada del bol)",
+            "precio_texto": "1,00 €",
+            "precio_num": 1.0,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-22311",
+            "grupo": "Postres +Proteínas",
+            "categoria": "Postres y yogures",
+            "nombre": "Natillas sabor vainilla +Proteínas 12 g",
+            "mercadona_id": "22311",
+            "cantidad": "1 pack (4 × 120 g)",
+            "dias_uso": "Post-cena (añadir 2.º pack si quieres cubrir las 5 noches)",
+            "precio_texto": "1,75 €",
+            "precio_num": 1.75,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-21061",
+            "grupo": "Postres +Proteínas",
+            "categoria": "Postres y yogures",
+            "nombre": "Natillas con chocolate +Proteínas 10 g",
+            "mercadona_id": "21061",
+            "cantidad": "1 pack (4 × 120 g)",
+            "dias_uso": "Post-cena (añadir 2.º pack si quieres cubrir las 5 noches)",
+            "precio_texto": "1,75 €",
+            "precio_num": 1.75,
+            "notas": ""
+          },
+          {
+            "id_check": "2026-W51-9905",
+            "grupo": "Postres +Proteínas",
+            "categoria": "Postres y yogures",
+            "nombre": "Mousse sabor chocolate +Proteínas 10 g (opcional 3.º)",
+            "mercadona_id": "9905",
+            "cantidad": "1 pack (4 × 100 g)",
+            "dias_uso": "Post-cena opcional",
+            "precio_texto": "2,55 €",
+            "precio_num": 2.55,
+            "notas": "Opcional"
+          }
+        ]
+      },
+      "search_text": "2026 w51 semana 51 menu semanal de cenas semana 51 2026 1 persona 100 poke bowls martes 15 a domingo 20 de diciembre de 2026 puertollano jueves 17 libre por cine y futbol 1 persona estancia cocina basica airfryer sarten microondas olla martes 15 12 miercoles 16 12 jueves 17 12 cine y futbol libre fuera de cesta viernes 18 12 sabado 19 12 domingo 20 12 martes 15 12 cena poke bowl de salmon estilo teriyaki saludable omega 3 noelia estevez healthycookingwith ig dbyjylkokjz airfryer sarten microondas 1 2 bandeja de escalopin de salmon 175 g 2 uds id 87203 1 vasito de arroz cocido basmati sabroz 125 g id 22280 1 2 aguacate a granel id 3830 y 1 2 pepino id 69584 salsa teriyaki original 2 3 cdas de salsa de soja en casa 0 00 1 cda de miel en casa 0 00 1 diente de ajo morado picado id 69297 1 cdta de mostaza en casa 0 00 zumo de 1 2 limon id 3210 y 125 ml de agua con 1 cda de harina fina de maiz maicena id 9588 miercoles 16 12 cena pokebol de salmon en cosori con edamame maiz y cherrys omega 3 mario ortiz libro mas de 80 recetas faciles pag 108 airfryer olla microondas 1 2 bandeja restante de escalopin de salmon 175 g 2 uds id 87203 bandeja 100 liquidada 1 vasito restante de arroz cocido basmati sabroz 125 g id 22280 pack 100 liquidado 100 g de edamame desgranado en casa 0 00 1 latita pequena de maiz dulce 75 g id 16714 1 3 bandeja de tomates cherry pera kumato 100 g id 69930 y 1 2 pepino id 69584 vinagreta original 5 10 ml de aove 1 cdta 1 cda zumo de 1 2 limon restante id 3210 limon liquidado 1 cda de salsa de soja en casa 0 00 pizca de ajo granulado id 86656 y 1 cdta de jengibre molido id 34149 se utiliza edamame congelado de stock propio en lugar de conserva no existe en lata en mercadona vasito de arroz basmati 1 min para liquidar el pack del martes y coccion del salmon en cosori amparada en la nota original de mario ortiz viernes 18 12 cena bowl de pollo especiado en cosori y salsa de mango hiperproteico ultra limpio noelia estevez healthycookingwith ig dvg5o8silge airfryer microondas 1 bandeja entera de taquitos de pollo 360 g id 17564 si compraste el martes descongelar en nevera desde el jueves noche marinado original sal pimenton dulce id 60573 oregano id 5598 1 diente de ajo morado picado id 69297 1 cdta de miel en casa 0 00 y 1 2 flus de spray aove id 4718 1 vasito de arroz cocido integral sabroz 125 g id 22281 1 2 mango maduro id 3050 reserva la otra mitad en taper cerrado para el domingo 1 2 aguacate restante id 3830 aguacate 100 liquidado 1 3 bandeja de tomates cherry 100 g id 69930 1 2 pepino id 69584 1 4 cebolla roja id 69162 zumo de 1 lima id 3897 y perejil id 5599 se utiliza 1 bandeja completa de taquitos de pollo 360 g id 17564 por peticion expresa de cocinados en cosori twinfry 10l con spray aove y tomates cherry id 69930 en lugar de tomate ensalada para unificar frescos sabado 19 12 cena bowl de quinoa pollo en cosori y salsa de yogur 0 queso hiperproteico mario ortiz recetario mensual septiembre 2024 pag 7 airfryer microondas 2 a bandeja entera de taquitos de pollo 360 g id 17564 descongelar desde el viernes noche si se congelo pollo 100 liquidado 1 vasito de quinoa cocida blanca y roja sabroz 125 g id 22278 1 3 bandeja restante de tomates cherry pera kumato 100 g id 69930 bandeja 100 liquidada y 1 2 pepino id 69584 salsa de yogur original 0 queso 1 tarrina 125 g de yogur griego natural ligero hacendado id 52421 sal oregano id 5598 ajo granulado id 86656 cebolla en polvo id 34138 y 5 ml 1 cdta de aove se utiliza 1 bandeja completa de taquitos de pollo 360 g id 17564 por peticion expresa de cocinados en cosori twinfry 10l y tomates cherry unificados de la bandeja semanal id 69930 domingo 20 12 cena poke bowl de langostinos mango edamame y sesamo cierre ligero plan auxiliar html md cenas airfryer y bowls sin queso pdf sin autoria humana verificada microondas 1 bandeja de langostino cocido y pelado hacendado ultracongelado 220 g id 24477 descongelar en nevera desde la manana o bajo chorro de agua fria 10 min 100 liquidada 1 vasito restante de quinoa cocida blanca y roja sabroz 125 g id 22278 pack 100 liquidado 1 2 mango restante en dados id 3050 mango 100 liquidado 1 2 pepino id 69584 60 g de zanahoria en tiras escurrida id 13328 1 4 cebolla roja picada fina id 69162 75 g de edamame en casa 0 00 y 1 cdta de semillas de sesamo tostado id 34964 alino original 1 cda de salsa de soja en casa 0 00 1 cdta de aove 5 ml y 1 cdta de mostaza en casa 0 00 sustitucion de pina por la 2 a mitad del mango fresco del viernes id 3050 confirmada por para residuo cero anadiendo un punado de edamame de stock propio escalopin de salmon taquitos de pollo langostino cocido y pelado hacendado ultracongelado arroz cocido basmati sabroz arroz cocido integral sabroz quinoa cocida blanca y roja sabroz aguacate a granel mango pepino tomates cherry pera kumato limon lima cebollas rojas ajos morados maiz dulce hacendado zanahoria en tiras hacendado yogur griego natural ligero hacendado harina fina de maiz hacendado maicena semillas sesamo tostado hacendado aceite de oliva virgen extra hacendado spray aceite de oliva virgen extra hacendado jengibre molido hacendado ajo granulado hacendado cebolla en polvo hacendado pimenton dulce hacendado oregano hacendado perejil hacendado natillas sabor vainilla proteinas 12 g natillas con chocolate proteinas 10 g mousse sabor chocolate proteinas 10 g opcional 3 o"
+    },
     {
       "id": "2026-W50",
       "semana_iso": 50,
