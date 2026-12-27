@@ -2,7 +2,7 @@
 window.__STARKY_MENUS__ = {
   "schema_version": 1,
   "app_titulo": "Starky Menús",
-  "generado_en": "2026-12-27T18:40:49Z",
+  "generado_en": "2026-12-27T18:41:30Z",
   "semana_actual_id": "2026-W53",
   "total_semanas": 9,
   "utensilios_disponibles": [
@@ -10,8 +10,8 @@ window.__STARKY_MENUS__ = {
     "Microondas",
     "Sartén",
     "Airfryer",
-    "Sin cocción",
-    "Olla"
+    "Olla",
+    "Sin cocción"
   ],
   "semanas": [
     {
@@ -29,7 +29,7 @@ window.__STARKY_MENUS__ = {
         "cena"
       ],
       "dias_planificados": 5,
-      "total_platos": 10,
+      "total_platos": 8,
       "ubicacion_resumen": "Estancia · cocina básica",
       "equipamiento_resumen": "Cecotec Mambo Touch (2 comidas saludables en Jarra Habana + MamboMix), Cosori Dual Blaze TwinFry 10L (arranque en frío sobre papel protector + volteo obligatorio al 50 %), sartén (2 min) y microondas (1 min para vasitos Sabroz)",
       "criterios_resumen": "0 % QUESO en todas las recetas · Grasas saturadas < 18,0 g/día · 0 carnes rojas en toda la semana · 2 noches de Fajitas XL (liquidando las 4 tortillas XL en casa antes de Nochevieja) · 4/4 bandejas del congelador liquidadas (2 contramuslos, 1 salmón, 1 alitas compensadas con merluza) · Compra en 2 tandas estancas (Lunes 28 y Sábado 2) · Catálogo Mercadona real Puertollano.",
@@ -37,12 +37,11 @@ window.__STARKY_MENUS__ = {
         "Mambo",
         "Microondas",
         "Sartén",
-        "Airfryer",
-        "Sin cocción"
+        "Airfryer"
       ],
       "badges": [
         "2 personas",
-        "10 platos",
+        "8 platos",
         "Mambo",
         "Microondas",
         "0% queso",
@@ -434,36 +433,6 @@ window.__STARKY_MENUS__ = {
           "estado": "",
           "tomas": [
             {
-              "id": "2026-W53-d3-comida",
-              "tipo": "comida",
-              "tipo_label": "Comida",
-              "emoji": "🍽️",
-              "titulo": "❌ Excluida (Comida en casa de Contreras)",
-              "etiqueta_extra": "",
-              "libre": false,
-              "nota_libre": "",
-              "autor": "Recetario propio",
-              "fuente": "",
-              "utensilios": [
-                "Sin cocción"
-              ],
-              "tiempo": "~5–10 min",
-              "ingredientes": [],
-              "elaboracion": [],
-              "hardware_notas": [],
-              "adaptaciones": "",
-              "macros": {
-                "kcal": null,
-                "prot_g": null,
-                "hc_g": null,
-                "grasas_g": null,
-                "sat_g": null,
-                "semaforo": "verde",
-                "texto": ""
-              },
-              "search_text": "miercoles 30 12 comida excluida comida en casa de contreras recetario propio sin coccion"
-            },
-            {
               "id": "2026-W53-d3-cena",
               "tipo": "cena",
               "tipo_label": "Cena",
@@ -630,41 +599,11 @@ window.__STARKY_MENUS__ = {
           "estado": "",
           "tomas": [
             {
-              "id": "2026-W53-d7-comida",
-              "tipo": "comida",
-              "tipo_label": "Comida",
-              "emoji": "🍽️",
-              "titulo": "❌ Excluida (Bautizo de Lucía)",
-              "etiqueta_extra": "",
-              "libre": false,
-              "nota_libre": "",
-              "autor": "Recetario propio",
-              "fuente": "",
-              "utensilios": [
-                "Sin cocción"
-              ],
-              "tiempo": "~5–10 min",
-              "ingredientes": [],
-              "elaboracion": [],
-              "hardware_notas": [],
-              "adaptaciones": "",
-              "macros": {
-                "kcal": null,
-                "prot_g": null,
-                "hc_g": null,
-                "grasas_g": null,
-                "sat_g": null,
-                "semaforo": "verde",
-                "texto": ""
-              },
-              "search_text": "domingo 03 01 comida excluida bautizo de lucia recetario propio sin coccion"
-            },
-            {
               "id": "2026-W53-d7-cena",
               "tipo": "cena",
               "tipo_label": "Cena",
               "emoji": "🦃",
-              "titulo": "Tacos/Brochetas de Pavo en Cosori con Ensalada de Brotes, Cherrys y Pepino (2 Personas · Post-Bautizo · Cierre Tanda 2)",
+              "titulo": "Tacos/Brochetas de Pavo en Cosori con Ensalada de Brotes, Cherrys y Pepino (2 Personas · Digestiva · Cierre Tanda 2)",
               "etiqueta_extra": "",
               "libre": false,
               "nota_libre": "",
@@ -700,7 +639,7 @@ window.__STARKY_MENUS__ = {
                 "semaforo": "verde",
                 "texto": "~395 kcal · 63,0 g proteína · 1,5 g sat (🟢 Ultra-ligera y digestiva tras el bautizo)."
               },
-              "search_text": "domingo 03 01 cena tacos brochetas de pavo en cosori con ensalada de brotes cherrys y pepino 2 personas post bautizo cierre tanda 2 mario ortiz recetario mensual junio 2024 pag 3 airfryer 1 bandeja entera de tacos de pavo 570 g 285 g c u id 12874 100 liquidada 1 2 paquete restante de ensalada mezcla brotes tiernos lavada 50 g id 69757 bolsa liquidada 1 2 bandeja restante de tomates cherry pera kumato 150 g id 69930 bandeja liquidada pepino en rodajas en casa 0 00 2 flus spray aove id 4718 2 cdtas aove 10 ml total para alinar ensalada sal pimienta oregano y ajo en polvo 1 bandeja entera de tacos de pavo 570 g id 12874 285 g p cocinados en cosori twinfry 10l en arranque en frio en lugar de sarten ensalada unificada con la 2 a mitad de brotes tiernos id 69757 los 150 g restantes de cherrys kumato id 69930 y pepino en stock 0 00 para residuo cero"
+              "search_text": "domingo 03 01 cena tacos brochetas de pavo en cosori con ensalada de brotes cherrys y pepino 2 personas digestiva cierre tanda 2 mario ortiz recetario mensual junio 2024 pag 3 airfryer 1 bandeja entera de tacos de pavo 570 g 285 g c u id 12874 100 liquidada 1 2 paquete restante de ensalada mezcla brotes tiernos lavada 50 g id 69757 bolsa liquidada 1 2 bandeja restante de tomates cherry pera kumato 150 g id 69930 bandeja liquidada pepino en rodajas en casa 0 00 2 flus spray aove id 4718 2 cdtas aove 10 ml total para alinar ensalada sal pimienta oregano y ajo en polvo 1 bandeja entera de tacos de pavo 570 g id 12874 285 g p cocinados en cosori twinfry 10l en arranque en frio en lugar de sarten ensalada unificada con la 2 a mitad de brotes tiernos id 69757 los 150 g restantes de cherrys kumato id 69930 y pepino en stock 0 00 para residuo cero"
             }
           ]
         }
@@ -746,7 +685,7 @@ window.__STARKY_MENUS__ = {
         {
           "dia": "Miércoles 30/12",
           "toma": "Comida",
-          "racion": "❌ Casa de Contreras",
+          "racion": "❌ Comida fuera de casa",
           "macros_texto": "—",
           "total_sat_dia": "—",
           "sat_num": null,
@@ -800,7 +739,7 @@ window.__STARKY_MENUS__ = {
         {
           "dia": "Domingo 03/01",
           "toma": "Comida",
-          "racion": "❌ Bautizo de Lucía",
+          "racion": "❌ Celebración familiar fuera",
           "macros_texto": "—",
           "total_sat_dia": "—",
           "sat_num": null,
@@ -811,7 +750,7 @@ window.__STARKY_MENUS__ = {
           "toma": "Cena (2p)",
           "racion": "285 g tacos de pavo + 75 g cherrys + 50 g brotes + pepino (stock) + 5 ml AOVE",
           "macros_texto": "395 kcal · 63,0 g P · 1,5 g sat",
-          "total_sat_dia": "Cena digestiva post-bautizo",
+          "total_sat_dia": "Cena digestiva ligera",
           "sat_num": 1.5,
           "semaforo": "verde"
         }
@@ -1091,7 +1030,7 @@ window.__STARKY_MENUS__ = {
           }
         ]
       },
-      "search_text": "2026 w53 semana 53 menu semanal semana 53 2026 2027 2 personas mambo fajitas xl vaciar congelador 2026 12 28 al 2027 01 03 2 personas estancia cocina basica mambo microondas sarten airfryer sin coccion lunes 28 12 martes 29 12 miercoles 30 12 jueves 31 12 nochevieja excluido entero sin compra ni cocinado viernes 01 01 ano nuevo excluido entero sin compra ni cocinado sabado 02 01 domingo 03 01 lunes 28 12 comida mambo pollo a la cerveza con arroz basmati 2 personas mambo touch stock congelador 1 cecotec mambo web oficial cecotec es recetas mambo mambo microondas 1 bandeja de contramuslos de pollo deshuesados sin piel 550 g congelador 0 00 troceados en dados de bocado 1 lata de cerveza 0 0 sin alcohol falke 330 ml id 21747 100 liquidada 175 g de cebolla roja en juliana id 69162 125 g de zanahoria en rodajas id 69669 2 dientes de ajo en casa 0 00 1 hoja de laurel 25 ml de agua 10 g de maicena en casa 0 00 10 g 1 cda de salsa de soja despensa 20 ml de aove id 4740 sal y pimienta guarnicion 1 pack 2 de arroz cocido basmati sabroz 250 g 1 vasito c u id 22280 100 liquidado 1 bandeja entera de contramuslos de pollo deshuesados sin piel del congelador 550 g 0 00 en lugar de 600 g de cuarto trasero cerveza 0 0 sin alcohol falke id 21747 suelta cebolla roja id 69162 unificada con el resto de tanda 1 acompanado con 1 pack 2 de arroz basmati sabroz id 22280 lunes 28 12 cena fajitas xl 1 tacos xl de langostinos aguacate y salsa de yogur 2 personas 0 queso stock tortillas 1 noelia estevez healthycookingwith ig drcatc0imrk sarten 2 tortillas xl grandes 1 c u en casa 0 00 1 bandeja de langostino crudo y pelado hacendado ultracongelado 220 g netos 110 g c u id 24486 descongelar previamente en nevera 2 tomates pera 1 c u id 69912 100 liquidados 1 4 cebolla roja id 69162 1 aguacate a granel 1 2 c u id 3830 y pepino en bastones en casa 0 00 marinado langostinos original 1 2 flus spray aove id 4718 pimenton dulce cebolla en polvo y sal salsa de yogur original 0 queso 1 tarrina 125 g 62 g c u de yogur griego natural ligero en casa 0 00 zumo de 1 2 limon id 3210 sal pimienta ajo en polvo cebolla en polvo oregano perejil y comino se utilizan 2 tortillas xl de trigo en stock 1 por persona 0 00 en lugar de tortillas de maiz salsa de yogur preparada con yogur griego natural ligero en stock 0 queso se anaden bastones de pepino en nevera 0 00 como acompanamiento fresco martes 29 12 comida mambo garbanzos con langostinos 2 personas mambo touch 2 legumbre marisco cecotec mambo web oficial cecotec es recetas mambo mambo 1 tarro de garbanzo cocido hacendado 400 g escurridos 200 g c u id 26029 100 liquidado 1 bandeja de langostino crudo y pelado hacendado ultracongelado 220 g 110 g c u id 24486 2 a bandeja liquidada 400 ml de caldo de pescado hacendado id 7325 congelar los 600 ml sobrantes en taper 1 pimiento verde freir id 69320 1 cebolla roja id 69162 1 diente de ajo en casa 0 00 2 3 cdas de tomate triturado hacendado id 16044 congelar sobrante en porciones 15 20 ml de aove 1 2 cdta de pimenton dulce y sal 1 bandeja de langostinos crudos pelados 220 g id 24486 en lugar de 8 gambones con cascara para aprovechar el formato de tanda 1 y sumar proteina marina limpia 2 3 cdas de tomate triturado id 16044 por no existir tomate concentrado en mercadona cebolla roja unificada id 69162 martes 29 12 cena fajitas xl 2 fajitas de pollo en cosori twinfry 2 personas 0 queso stock tortillas 2 congelador 2 laura sacristan shoot the cook shoothecook airfryer sarten microondas 1 bandeja de contramuslos de pollo deshuesados sin piel 550 g 275 g c u congelador 0 00 cortados en tiras gruesas 2 tortillas xl grandes restantes 1 c u en casa 0 00 paquete liquidado 1 pimiento rojo id 69310 100 liquidado 1 pimiento verde freir restante id 69320 pimientos liquidados resto de cebolla roja en tiras id 69162 malla liquidada 1 aguacate a granel restante 1 2 c u id 3830 aguacates liquidados y 1 lima id 3897 100 liquidada especias y salsa 0 queso 1 tarrina 125 g 62 g c u de yogur griego natural ligero en casa 0 00 1 cdta de ajo cebolla en polvo 1 cdta de pimenton dulce 1 cdta de comino molido 1 cdta de oregano sal pimienta y 2 flus de spray aove id 4718 2 a bandeja entera de contramuslos de pollo deshuesados sin piel del congelador 550 g 0 00 en lugar de pechuga 2 tortillas xl en stock 1 c u 0 00 4 4 tortillas liquidadas 0 queso y sin levadura nutricional ni cilantro aguacate a granel en dados id 3830 yogur griego ligero en stock en lugar de guacamole comprado protocolo cosori en arranque en frio sobre papel protector sin precalentar volteo obligatorio miercoles 30 12 comida excluida comida en casa de contreras recetario propio sin coccion miercoles 30 12 cena salmon cajun con brocoli al limon y ensalada de pepino 2 personas omega 3 stock congelador 3 cierre tanda 1 plan auxiliar html md cenas airfryer y bowls sin queso pdf sin autoria humana verificada airfryer 1 bandeja de lomos de salmon congelador 0 00 descongelados y secos con papel 1 pieza entera de brocoli 470 g 235 g ramilletes c u id 69580 100 liquidado pepino en rodajas en casa 0 00 zumo de 1 2 limon restante id 3210 limon tanda 1 liquidado 2 flus de spray aove id 4718 y mezcla cajun 1 2 cdta ajo en polvo cebolla en polvo pimenton dulce comino sal y pimienta 1 bandeja de lomos de salmon del congelador 0 00 descongelados en nevera se anade guarnicion de pepino en rodajas en stock 0 00 protocolo cosori en arranque en frio sobre papel protector a 190 oc 12 min con volteo al minuto 6 sabado 02 01 comida alitas de pollo crujientes al ajo y limon con patatas gajo y zanahoria 2 personas stock congelador 4 inicio tanda 2 plan auxiliar html md cenas airfryer y bowls sin queso pdf sin autoria humana verificada airfryer 1 bandeja de alitas de pollo congelador 0 00 descongeladas y muy bien secadas con papel de cocina si la bandeja es grande de 900 g servir 6 8 uds p y reservar el sobrante 2 patatas a granel 1 c u 250 g c u id 69066 100 liquidadas cortadas en gajos resto del paquete de zanahorias 375 g id 69669 de tanda 1 paquete liquidado cortadas en bastones crujientes 1 2 cdtas de maicena en casa 0 00 seca la piel y la deja crujiente sin aceite 1 cdta de ajo en polvo sal pimienta negra zumo de 1 2 limon id 3210 perejil y 1 flus de spray aove solo para las patatas id 4718 1 bandeja de alitas de pollo del congelador 0 00 racion controlada de 6 8 piezas persona 175 g comestible para proteger ldl se anaden 2 patatas a granel en gajos id 69066 en zona 2 de cosori twinfry 10l y los bastones de zanahoria restantes de tanda 1 id 69669 arranque en frio sobre papel protector volteo obligatorio sabado 02 01 cena merluza en freidora de aire con cherrys asados y brotes 2 personas ultra limpia 1 5 g sat laura sacristan shoot the cook shoothecook airfryer 1 caja de lomos y centros de merluza del cabo hacendado ultracongelados 400 g 200 g c u id 62113 100 liquidada descongelar previamente en nevera 1 2 bandeja de tomates cherry pera kumato 150 g id 69930 1 2 paquete de ensalada mezcla brotes tiernos lavada 50 g id 69757 zumo de 1 2 limon restante id 3210 limon tanda 2 liquidado 2 cdtas de aove 10 ml total 5 ml c u sal pimienta y ajo en polvo perejil se omite el jamon serrano original para blindar 18 g sat dia el dia de alitas y cuidar hierro 0 carne roja procesada caja de 400 g de lomos y centros de merluza id 62113 200 g p protocolo cosori en arranque en frio sobre papel protector a 190 oc 10 min con volteo al minuto 5 domingo 03 01 comida excluida bautizo de lucia recetario propio sin coccion domingo 03 01 cena tacos brochetas de pavo en cosori con ensalada de brotes cherrys y pepino 2 personas post bautizo cierre tanda 2 mario ortiz recetario mensual junio 2024 pag 3 airfryer 1 bandeja entera de tacos de pavo 570 g 285 g c u id 12874 100 liquidada 1 2 paquete restante de ensalada mezcla brotes tiernos lavada 50 g id 69757 bolsa liquidada 1 2 bandeja restante de tomates cherry pera kumato 150 g id 69930 bandeja liquidada pepino en rodajas en casa 0 00 2 flus spray aove id 4718 2 cdtas aove 10 ml total para alinar ensalada sal pimienta oregano y ajo en polvo 1 bandeja entera de tacos de pavo 570 g id 12874 285 g p cocinados en cosori twinfry 10l en arranque en frio en lugar de sarten ensalada unificada con la 2 a mitad de brotes tiernos id 69757 los 150 g restantes de cherrys kumato id 69930 y pepino en stock 0 00 para residuo cero langostino crudo y pelado hacendado ultracongelado garbanzo cocido hacendado caldo de pescado hacendado arroz cocido basmati sabroz cerveza 0 0 sin alcohol falke tomate triturado hacendado cebollas rojas zanahorias pimiento verde freir pimiento rojo tomate pera a granel aguacate a granel brocoli limon lima lomos y centros de merluza del cabo hacendado ultracongelados tacos de pavo patata a granel ensalada mezcla brotes tiernos lavada tomates cherry pera kumato limon"
+      "search_text": "2026 w53 semana 53 menu semanal semana 53 2026 2027 2 personas mambo fajitas xl vaciar congelador 2026 12 28 al 2027 01 03 2 personas estancia cocina basica mambo microondas sarten airfryer lunes 28 12 martes 29 12 miercoles 30 12 jueves 31 12 nochevieja excluido entero sin compra ni cocinado viernes 01 01 ano nuevo excluido entero sin compra ni cocinado sabado 02 01 domingo 03 01 lunes 28 12 comida mambo pollo a la cerveza con arroz basmati 2 personas mambo touch stock congelador 1 cecotec mambo web oficial cecotec es recetas mambo mambo microondas 1 bandeja de contramuslos de pollo deshuesados sin piel 550 g congelador 0 00 troceados en dados de bocado 1 lata de cerveza 0 0 sin alcohol falke 330 ml id 21747 100 liquidada 175 g de cebolla roja en juliana id 69162 125 g de zanahoria en rodajas id 69669 2 dientes de ajo en casa 0 00 1 hoja de laurel 25 ml de agua 10 g de maicena en casa 0 00 10 g 1 cda de salsa de soja despensa 20 ml de aove id 4740 sal y pimienta guarnicion 1 pack 2 de arroz cocido basmati sabroz 250 g 1 vasito c u id 22280 100 liquidado 1 bandeja entera de contramuslos de pollo deshuesados sin piel del congelador 550 g 0 00 en lugar de 600 g de cuarto trasero cerveza 0 0 sin alcohol falke id 21747 suelta cebolla roja id 69162 unificada con el resto de tanda 1 acompanado con 1 pack 2 de arroz basmati sabroz id 22280 lunes 28 12 cena fajitas xl 1 tacos xl de langostinos aguacate y salsa de yogur 2 personas 0 queso stock tortillas 1 noelia estevez healthycookingwith ig drcatc0imrk sarten 2 tortillas xl grandes 1 c u en casa 0 00 1 bandeja de langostino crudo y pelado hacendado ultracongelado 220 g netos 110 g c u id 24486 descongelar previamente en nevera 2 tomates pera 1 c u id 69912 100 liquidados 1 4 cebolla roja id 69162 1 aguacate a granel 1 2 c u id 3830 y pepino en bastones en casa 0 00 marinado langostinos original 1 2 flus spray aove id 4718 pimenton dulce cebolla en polvo y sal salsa de yogur original 0 queso 1 tarrina 125 g 62 g c u de yogur griego natural ligero en casa 0 00 zumo de 1 2 limon id 3210 sal pimienta ajo en polvo cebolla en polvo oregano perejil y comino se utilizan 2 tortillas xl de trigo en stock 1 por persona 0 00 en lugar de tortillas de maiz salsa de yogur preparada con yogur griego natural ligero en stock 0 queso se anaden bastones de pepino en nevera 0 00 como acompanamiento fresco martes 29 12 comida mambo garbanzos con langostinos 2 personas mambo touch 2 legumbre marisco cecotec mambo web oficial cecotec es recetas mambo mambo 1 tarro de garbanzo cocido hacendado 400 g escurridos 200 g c u id 26029 100 liquidado 1 bandeja de langostino crudo y pelado hacendado ultracongelado 220 g 110 g c u id 24486 2 a bandeja liquidada 400 ml de caldo de pescado hacendado id 7325 congelar los 600 ml sobrantes en taper 1 pimiento verde freir id 69320 1 cebolla roja id 69162 1 diente de ajo en casa 0 00 2 3 cdas de tomate triturado hacendado id 16044 congelar sobrante en porciones 15 20 ml de aove 1 2 cdta de pimenton dulce y sal 1 bandeja de langostinos crudos pelados 220 g id 24486 en lugar de 8 gambones con cascara para aprovechar el formato de tanda 1 y sumar proteina marina limpia 2 3 cdas de tomate triturado id 16044 por no existir tomate concentrado en mercadona cebolla roja unificada id 69162 martes 29 12 cena fajitas xl 2 fajitas de pollo en cosori twinfry 2 personas 0 queso stock tortillas 2 congelador 2 laura sacristan shoot the cook shoothecook airfryer sarten microondas 1 bandeja de contramuslos de pollo deshuesados sin piel 550 g 275 g c u congelador 0 00 cortados en tiras gruesas 2 tortillas xl grandes restantes 1 c u en casa 0 00 paquete liquidado 1 pimiento rojo id 69310 100 liquidado 1 pimiento verde freir restante id 69320 pimientos liquidados resto de cebolla roja en tiras id 69162 malla liquidada 1 aguacate a granel restante 1 2 c u id 3830 aguacates liquidados y 1 lima id 3897 100 liquidada especias y salsa 0 queso 1 tarrina 125 g 62 g c u de yogur griego natural ligero en casa 0 00 1 cdta de ajo cebolla en polvo 1 cdta de pimenton dulce 1 cdta de comino molido 1 cdta de oregano sal pimienta y 2 flus de spray aove id 4718 2 a bandeja entera de contramuslos de pollo deshuesados sin piel del congelador 550 g 0 00 en lugar de pechuga 2 tortillas xl en stock 1 c u 0 00 4 4 tortillas liquidadas 0 queso y sin levadura nutricional ni cilantro aguacate a granel en dados id 3830 yogur griego ligero en stock en lugar de guacamole comprado protocolo cosori en arranque en frio sobre papel protector sin precalentar volteo obligatorio miercoles 30 12 cena salmon cajun con brocoli al limon y ensalada de pepino 2 personas omega 3 stock congelador 3 cierre tanda 1 plan auxiliar html md cenas airfryer y bowls sin queso pdf sin autoria humana verificada airfryer 1 bandeja de lomos de salmon congelador 0 00 descongelados y secos con papel 1 pieza entera de brocoli 470 g 235 g ramilletes c u id 69580 100 liquidado pepino en rodajas en casa 0 00 zumo de 1 2 limon restante id 3210 limon tanda 1 liquidado 2 flus de spray aove id 4718 y mezcla cajun 1 2 cdta ajo en polvo cebolla en polvo pimenton dulce comino sal y pimienta 1 bandeja de lomos de salmon del congelador 0 00 descongelados en nevera se anade guarnicion de pepino en rodajas en stock 0 00 protocolo cosori en arranque en frio sobre papel protector a 190 oc 12 min con volteo al minuto 6 sabado 02 01 comida alitas de pollo crujientes al ajo y limon con patatas gajo y zanahoria 2 personas stock congelador 4 inicio tanda 2 plan auxiliar html md cenas airfryer y bowls sin queso pdf sin autoria humana verificada airfryer 1 bandeja de alitas de pollo congelador 0 00 descongeladas y muy bien secadas con papel de cocina si la bandeja es grande de 900 g servir 6 8 uds p y reservar el sobrante 2 patatas a granel 1 c u 250 g c u id 69066 100 liquidadas cortadas en gajos resto del paquete de zanahorias 375 g id 69669 de tanda 1 paquete liquidado cortadas en bastones crujientes 1 2 cdtas de maicena en casa 0 00 seca la piel y la deja crujiente sin aceite 1 cdta de ajo en polvo sal pimienta negra zumo de 1 2 limon id 3210 perejil y 1 flus de spray aove solo para las patatas id 4718 1 bandeja de alitas de pollo del congelador 0 00 racion controlada de 6 8 piezas persona 175 g comestible para proteger ldl se anaden 2 patatas a granel en gajos id 69066 en zona 2 de cosori twinfry 10l y los bastones de zanahoria restantes de tanda 1 id 69669 arranque en frio sobre papel protector volteo obligatorio sabado 02 01 cena merluza en freidora de aire con cherrys asados y brotes 2 personas ultra limpia 1 5 g sat laura sacristan shoot the cook shoothecook airfryer 1 caja de lomos y centros de merluza del cabo hacendado ultracongelados 400 g 200 g c u id 62113 100 liquidada descongelar previamente en nevera 1 2 bandeja de tomates cherry pera kumato 150 g id 69930 1 2 paquete de ensalada mezcla brotes tiernos lavada 50 g id 69757 zumo de 1 2 limon restante id 3210 limon tanda 2 liquidado 2 cdtas de aove 10 ml total 5 ml c u sal pimienta y ajo en polvo perejil se omite el jamon serrano original para blindar 18 g sat dia el dia de alitas y cuidar hierro 0 carne roja procesada caja de 400 g de lomos y centros de merluza id 62113 200 g p protocolo cosori en arranque en frio sobre papel protector a 190 oc 10 min con volteo al minuto 5 domingo 03 01 cena tacos brochetas de pavo en cosori con ensalada de brotes cherrys y pepino 2 personas digestiva cierre tanda 2 mario ortiz recetario mensual junio 2024 pag 3 airfryer 1 bandeja entera de tacos de pavo 570 g 285 g c u id 12874 100 liquidada 1 2 paquete restante de ensalada mezcla brotes tiernos lavada 50 g id 69757 bolsa liquidada 1 2 bandeja restante de tomates cherry pera kumato 150 g id 69930 bandeja liquidada pepino en rodajas en casa 0 00 2 flus spray aove id 4718 2 cdtas aove 10 ml total para alinar ensalada sal pimienta oregano y ajo en polvo 1 bandeja entera de tacos de pavo 570 g id 12874 285 g p cocinados en cosori twinfry 10l en arranque en frio en lugar de sarten ensalada unificada con la 2 a mitad de brotes tiernos id 69757 los 150 g restantes de cherrys kumato id 69930 y pepino en stock 0 00 para residuo cero langostino crudo y pelado hacendado ultracongelado garbanzo cocido hacendado caldo de pescado hacendado arroz cocido basmati sabroz cerveza 0 0 sin alcohol falke tomate triturado hacendado cebollas rojas zanahorias pimiento verde freir pimiento rojo tomate pera a granel aguacate a granel brocoli limon lima lomos y centros de merluza del cabo hacendado ultracongelados tacos de pavo patata a granel ensalada mezcla brotes tiernos lavada tomates cherry pera kumato limon"
     },
     {
       "id": "2026-W52",
